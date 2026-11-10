@@ -1,0 +1,35 @@
+
+<html>
+<body>
+<!--StartFragment--><h1><span>Linux &amp; DevOps Learning Journey 🚀</span></h1><p><span>Welcome to my </span><strong><span>Linux and DevOps Learning Journey</span></strong><span>!</span></p><p><span>This repository documents my hands-on learning, technical notes, Linux commands, practical exercises, troubleshooting experiences, and automation projects as I work towards becoming a Cloud / DevOps Engineer.</span></p><p><span>My goal is to build strong practical knowledge of Linux, Cloud Computing, Automation, and DevOps tools.</span></p><div><hr></div><h2><span>🎯 Learning Objectives</span></h2><ul><li><p><span>Understand Linux fundamentals and system administration.</span></p></li><li><p><span>Develop practical Linux command-line skills.</span></p></li><li><p><span>Learn Bash scripting and task automation.</span></p></li><li><p><span>Understand computer networking and troubleshooting.</span></p></li><li><p><span>Gain hands-on experience with AWS Cloud.</span></p></li><li><p><span>Learn Docker and Kubernetes.</span></p></li><li><p><span>Practise Infrastructure as Code using Terraform.</span></p></li><li><p><span>Build CI/CD pipelines.</span></p></li><li><p><span>Understand monitoring, logging, and cloud security.</span></p></li></ul><div><hr></div><h2><span>📚 Learning Roadmap</span></h2><h3><span>Phase 1 – Linux Fundamentals</span></h3><p><strong><span>Environment:</span></strong><span> Ubuntu 26.04 LTS on WSL2</span></p><p><span>Topics covered in the study notes:</span></p><ol start="1"><li><p><span>Linux Fundamentals</span></p></li><li><p><span>Linux Filesystem Hierarchy</span></p></li><li><p><span>File and Directory Management</span></p></li><li><p><span>Permissions and Ownership</span></p></li><li><p><span>Users and Groups</span></p></li><li><p><span>Process Management</span></p></li><li><p><span>Services and systemd</span></p></li><li><p><span>Networking Commands</span></p></li><li><p><span>Bash Scripting</span></p></li><li><p><span>Practical Automation Projects</span></p></li></ol><h3><span>Phase 2 – Networking Fundamentals</span></h3><ul><li><p><span>TCP/IP Model</span></p></li><li><p><span>OSI Model</span></p></li><li><p><span>IPv4 and IPv6</span></p></li><li><p><span>Subnetting</span></p></li><li><p><span>DNS and DHCP</span></p></li><li><p><span>Ports and Protocols</span></p></li><li><p><span>Routing and NAT</span></p></li><li><p><span>Firewalls</span></p></li><li><p><span>Network Troubleshooting</span></p></li></ul><p><strong><span>Practice environment:</span></strong><span> Ubuntu WSL2 and AWS EC2.</span></p><h3><span>Phase 3 – Advanced AWS</span></h3><ul><li><p><span>EC2</span></p></li><li><p><span>S3</span></p></li><li><p><span>IAM</span></p></li><li><p><span>VPC</span></p></li><li><p><span>RDS</span></p></li><li><p><span>Load Balancing</span></p></li><li><p><span>Auto Scaling</span></p></li><li><p><span>CloudWatch</span></p></li></ul><h3><span>Phase 4 – Docker</span></h3><ul><li><p><span>Docker Architecture</span></p></li><li><p><span>Images and Containers</span></p></li><li><p><span>Dockerfile</span></p></li><li><p><span>Docker Compose</span></p></li><li><p><span>Container Networking</span></p></li><li><p><span>Volumes</span></p></li></ul><h3><span>Phase 5 – Kubernetes</span></h3><ul><li><p><span>Kubernetes Architecture</span></p></li><li><p><span>Pods</span></p></li><li><p><span>Deployments</span></p></li><li><p><span>Services</span></p></li><li><p><span>ConfigMaps and Secrets</span></p></li><li><p><span>Ingress</span></p></li><li><p><span>Cluster Management</span></p></li></ul><h3><span>Phase 6 – Terraform</span></h3><ul><li><p><span>Infrastructure as Code</span></p></li><li><p><span>Providers</span></p></li><li><p><span>Resources</span></p></li><li><p><span>Variables</span></p></li><li><p><span>Outputs</span></p></li><li><p><span>State Management</span></p></li><li><p><span>AWS Infrastructure Provisioning</span></p></li></ul><h3><span>Phase 7 – CI/CD</span></h3><ul><li><p><span>Git and GitHub</span></p></li><li><p><span>GitHub Actions</span></p></li><li><p><span>Jenkins</span></p></li><li><p><span>Build Automation</span></p></li><li><p><span>Testing</span></p></li><li><p><span>Deployment Pipelines</span></p></li></ul><h3><span>Phase 8 – Monitoring and Logging</span></h3><ul><li><p><span>Prometheus</span></p></li><li><p><span>Grafana</span></p></li><li><p><span>CloudWatch</span></p></li><li><p><span>Log Management</span></p></li><li><p><span>Application Monitoring</span></p></li></ul><h3><span>Phase 9 – Cloud Security</span></h3><ul><li><p><span>IAM Best Practices</span></p></li><li><p><span>Security Groups</span></p></li><li><p><span>Network Security</span></p></li><li><p><span>Secrets Management</span></p></li><li><p><span>Least Privilege</span></p></li><li><p><span>Cloud Security Best Practices</span></p></li></ul><div><hr></div><h2><span>🛠️ Tools &amp; Technologies</span></h2>
+Category | Technologies
+-- | --
+Operating System | Linux, Ubuntu
+Scripting | Bash
+Cloud | AWS
+Version Control | Git, GitHub
+Containers | Docker
+Orchestration | Kubernetes
+Infrastructure as Code | Terraform
+CI/CD | Jenkins, GitHub Actions
+Monitoring | Prometheus, Grafana
+
+<div><hr></div><h2><span>💻 Practical Learning Approach</span></h2><p><span>For every topic, I aim to include:</span></p><ol start="1"><li><p><span>Simple definition.</span></p></li><li><p><span>Detailed explanation of how it works.</span></p></li><li><p><span>Real-world IT and Cloud/DevOps examples.</span></p></li><li><p><span>Practical commands and code with explanations.</span></p></li><li><p><span>Expected outputs.</span></p></li><li><p><span>Visual explanations and examples.</span></p></li><li><p><span>Interview-ready answers.</span></p></li><li><p><span>Why and when the concept is used.</span></p></li></ol><p><span>I believe in learning by doing, not just memorising commands.</span></p><div><hr></div><h2><span>📂 Repository Structure</span></h2><pre><code><span>linux-devops-learning-journey/
+│
+├── README.md
+│
+├── Phase-1-Linux-Fundamentals/
+│   ├── Linux-Basics/
+│   ├── File-Management/
+│   ├── Permissions-Ownership/
+│   ├── Users-Groups/
+│   ├── Process-Management/
+│   ├── Services-Systemd/
+│   ├── Networking/
+│   └── Bash-Scripting/
+│
+├── Practical-Examples/
+│
+└── Projects/</span></code></pre><div><hr></div><h2><span>📈 Learning Philosophy</span></h2><p><strong><span>Learn → Understand → Practise → Build → Troubleshoot → Improve</span></strong></p><p><span>This is a continuous learning journey. I will keep updating this repository as I progress through each phase and gain more practical experience.</span></p><div><hr></div><p><span>⭐ If you find these notes useful, feel free to explore the repository and share suggestions.</span></p><p><strong><span>Learning never stops. Building practical skills one step at a time!</span></strong></p><!--EndFragment-->
+</body>
+</html>
